@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: adc-filter-breakout-basic
+expected_outcome: |
+  A routed .kicad_pcb with 4 RC low-pass filter channels plus analog input and SPI output headers, 0 DRC violations, 0 unconnected nets, independently verified with kicad-cli.

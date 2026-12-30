@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: classd-audio-amp-complex
+expected_outcome: |
+  A routed .kicad_pcb with a stereo Class-D amp IC, input filtering, per-channel output LC filters, and speaker/audio-in terminals, 0 DRC violations, 0 unconnected nets, independently verified with kicad-cli.

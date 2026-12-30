@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: can-bus-node-complex
+expected_outcome: |
+  A routed .kicad_pcb with a fine-pitch MCU footprint, CAN transceiver, status LEDs, decoupling, and a CAN bus header, 0 DRC violations, 0 unconnected nets, independently verified with kicad-cli.

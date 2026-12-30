@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: sync-buck-current-sense-complex
+expected_outcome: |
+  A routed .kicad_pcb for a synchronous buck with external FETs, a gate driver IC, current-sense IC, and separate voltage/current feedback paths, 0 DRC violations, 0 unconnected nets, independently verified with kicad-cli.

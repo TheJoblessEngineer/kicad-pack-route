@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: sensor-buffer-breakout-basic
+expected_outcome: |
+  A routed .kicad_pcb with 2 identical divider+op-amp buffer channels and input/output headers, cleanly placed (no courtyard overlaps) and routed, 0 DRC violations, 0 unconnected nets, independently verified with kicad-cli.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: multirail-4layer-supply-complex
+expected_outcome: |
+  A routed 4-layer .kicad_pcb with AC input, bridge rectifier, and 3 independently-regulated DC rails each with their own feedback, compact, 0 DRC violations, 0 unconnected nets, and (since multiple rails share inner layers) zone fill areas independently checked to be nonzero, not just DRC-clean.
